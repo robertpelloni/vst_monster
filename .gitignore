@@ -2,3 +2,7 @@ node_modules
 /crawler/crawler
 crawler/crawler
 *.log
+
+# Dependencies (never track)
+node_modules/
+**/node_modules/
